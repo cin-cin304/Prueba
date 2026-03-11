@@ -1,0 +1,12 @@
+Prioridad:
+1. Preparar presentación (Urgente: 2 días)
+2. Ir al gimnasio (Intermedio: 5 días)
+3. Estudiar Python (Flexible: 7 días)
+
+Plan semanal:
+Lunes: Preparar presentación
+Martes: Preparar presentación
+Miércoles: Ir al gimnasio
+Jueves: Estudiar Python
+
+Razón: La prioridad 1 es la presentación por su deadline inminente.
